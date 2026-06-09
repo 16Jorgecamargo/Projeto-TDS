@@ -139,3 +139,6 @@ dist
 .claude/
 .vscode/
 docs/
+CLAUDE.md
+AGENTS.md
+openspec/
